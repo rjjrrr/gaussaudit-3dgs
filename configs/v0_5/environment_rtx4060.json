@@ -1,0 +1,46 @@
+{
+  "schema_version": "gaussaudit.environment.v1",
+  "captured_at": "2026-08-13T00:00:00+08:00",
+  "os": "Windows 11 x86_64",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_memory_mib": 8188,
+  "driver_version": "572.70",
+  "python": "3.8.20",
+  "pytorch": "2.4.1+cu118",
+  "torchvision": "0.19.1+cu118",
+  "cuda_runtime": "11.8",
+  "numpy": "1.24.4",
+  "pillow": "10.2.0",
+  "matplotlib": "3.7.5",
+  "plyfile": "1.1",
+  "tqdm": "4.67.1",
+  "rasterizer": "diff_gaussian_rasterization 0.0.0",
+  "knn_extension": "simple_knn 0.0.0",
+  "graphdeco_upstream_commit": "54c035f7834b564019656c7440c2a89c2ca4a5e7",
+  "spare_gs_provider_commit": "d3dc2524f6c8c8708f95fa41ce2d484dc15d6f14",
+  "checkpoints": [
+    {
+      "scene": "bonsai",
+      "relative_path": "gaussaudit_bonsai_native_250k_i3099/chkpnt3099.pth",
+      "iteration": 3099,
+      "gaussian_count": 250000,
+      "sha256": "8b9f5fa15658b7d161649bb42f7e8f6f049b71c96fb466f325eaf6c626eaabd1"
+    },
+    {
+      "scene": "ship",
+      "relative_path": "gaussaudit_ship_native_120k_stable/chkpnt3000.pth",
+      "iteration": 3000,
+      "gaussian_count": 91853,
+      "sha256": "5c5840a417d7bb9597eeac5f1268e41f5bd59685fdeaa4a0c49a20bd9d05878f"
+    }
+  ],
+  "graphdeco_runtime_files": {
+    "arguments/__init__.py": "7d11b09d705d73a676818dc9fad64a74cc4d05345c2ffcdc5ed6ab9c43e38204",
+    "gaussian_renderer/__init__.py": "d51f739f34d6dc7a845a441bb1bc68ed6d0da37c37697fd2adca301cfb4b4985",
+    "scene/gaussian_model.py": "44c13165e5be862c43027ecdb0fc0345be737853daba30119881da98dd3e7bdc",
+    "scene/gaussian_shadow.py": "40c2b3c1e043fd3d048639a637c5029ec57081dfc27a10b5015a18792421bc60",
+    "scene/__init__.py": "c4a9225d23b11e516cdb74d8be51cef9bb923ab007b74889c8b2334e28f549df",
+    "utils/camera_utils.py": "f48b6998bed9ce117c847f647ff21f35d12859f003c70b31f47e6797dadb5d47",
+    "utils/loss_utils.py": "b2276903c24fbbf495c68ba12c1aef7baa049ab4f3d70e68263ed1a13f526d3f"
+  }
+}

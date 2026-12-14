@@ -1,0 +1,112 @@
+{
+  "schema_version": "gaussaudit.v0_5_scene_registry.v1",
+  "scene": "ship",
+  "scene_status": "existing frozen development scene; not untouched",
+  "checkpoint_iteration": 3000,
+  "checkpoint_gaussian_count": 91853,
+  "spare_commit": "d3dc2524f6c8c8708f95fa41ce2d484dc15d6f14",
+  "budgets": [
+    512,
+    1024,
+    2048
+  ],
+  "runtime_blocks": 4,
+  "outer_seeds": [
+    3407,
+    6000,
+    9001
+  ],
+  "heldout_views": "all 25 standard test cameras",
+  "block_order": {
+    "1": [
+      "no_op",
+      "spare_512",
+      "spare_1024",
+      "spare_2048"
+    ],
+    "2": [
+      "spare_512",
+      "no_op",
+      "spare_2048",
+      "spare_1024"
+    ],
+    "3": [
+      "spare_1024",
+      "spare_2048",
+      "no_op",
+      "spare_512"
+    ],
+    "4": [
+      "spare_2048",
+      "spare_1024",
+      "spare_512",
+      "no_op"
+    ]
+  },
+  "manifests": [
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_1/01_no_op.json",
+      "sha256": "520e656fa850a8ad3d35bebe78b4d5455cf7d5f9c0356d8b26bf5bdf83a97ca3"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_1/02_spare_512.json",
+      "sha256": "f75695604a8fd1f50b53a80e41803c7b78d24d30e901a173c164bbdc960e085f"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_1/03_spare_1024.json",
+      "sha256": "973dcd4b3f943b6295ce0fb340ccc9fa7c0eb2dbf245299dffe052487b15ab8c"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_1/04_spare_2048.json",
+      "sha256": "241271462937099e59019b06b56f4275029d4530f95ab7fe4d07aaf85b12def5"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_2/01_spare_512.json",
+      "sha256": "13c61be59718457200d2a1c290105ac65f0177a93c8de591b70ef61879f37e0a"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_2/02_no_op.json",
+      "sha256": "44ef1a5c7d44104b71e857f11478742e2934eca7d866f69fbd79a1ede999ec44"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_2/03_spare_2048.json",
+      "sha256": "be8fe07690407807a8ac7ef1f7f5792604c38de3cec46b5fd4b0dfc09612e3e9"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_2/04_spare_1024.json",
+      "sha256": "5f8f7755f217585e8cea952e7ca99da753f41d68bfa2dfaad1444596de653183"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_3/01_spare_1024.json",
+      "sha256": "907f636e53e441b8c69a93992f782856246c24010b8dfce3b2e91dc7d6a0c2b7"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_3/02_spare_2048.json",
+      "sha256": "ca3ee3d8f05e281948f8dd7414f6574684a3db36779b74047009413cdbd25fc6"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_3/03_no_op.json",
+      "sha256": "52bc7532c829043ebd3bd19e193f3bcd0953f546eedf5ba1ecc9b5a1a08488f1"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_3/04_spare_512.json",
+      "sha256": "4a3e98e3d41de0a64956eabcbf020b0323b128c73e7530a3bf6a7e869cf41022"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_4/01_spare_2048.json",
+      "sha256": "269b81f37eb87afe96d36d3eb67c319cecfd4954f0d0e432fa91e1c2daa4b74f"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_4/02_spare_1024.json",
+      "sha256": "ff7adbc3cb6c875ebf2c6f2887082201d6fc19967db17d0c505902eded25a06e"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_4/03_spare_512.json",
+      "sha256": "07ad92bfb4ff4824b3b587a480ef85f55d1be84a89cd1bc33f9441e77174434b"
+    },
+    {
+      "path": "configs/v0_5/scene_validation/ship/block_4/04_no_op.json",
+      "sha256": "75ed30e94ab3583617f4f027d6c4ec3ca78b5b1e15d93049383bcac7fa09882a"
+    }
+  ]
+}

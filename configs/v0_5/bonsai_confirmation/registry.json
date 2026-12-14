@@ -1,0 +1,105 @@
+{
+  "schema_version": "gaussaudit.v0_5_confirmation_registry.v1",
+  "scene": "bonsai",
+  "runtime_blocks": 4,
+  "outer_seeds": [
+    3407,
+    6000,
+    9001
+  ],
+  "heldout_views": "all standard test cameras",
+  "replay_steps": 3000,
+  "extended_metrics": true,
+  "block_order": {
+    "1": [
+      "no_op",
+      "spare",
+      "gradient",
+      "random"
+    ],
+    "2": [
+      "spare",
+      "no_op",
+      "random",
+      "gradient"
+    ],
+    "3": [
+      "gradient",
+      "random",
+      "no_op",
+      "spare"
+    ],
+    "4": [
+      "random",
+      "gradient",
+      "spare",
+      "no_op"
+    ]
+  },
+  "manifests": [
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_1/01_no_op.json",
+      "sha256": "319808ee2c1dac479c2daba2aea3fc60e4c5fb19bdeca95e56cc2366602109ab"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_1/02_spare.json",
+      "sha256": "d47c28953b11abf7416289ae1261bc7e14e819653587fb670c0ab741b28fc000"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_1/03_gradient.json",
+      "sha256": "4058634ef1bbdea0e80bf094faf30f01885bee7132090d815883a001a57d3a81"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_1/04_random.json",
+      "sha256": "34a03d160b6215d22f7e1959e162bfab9eb6b5c492cc0c8b5662c4f8b7471892"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_2/01_spare.json",
+      "sha256": "cfba1a9a4f163933dea5c7263baaae7e5f62d61b9a8b063ad60076c48d7f3c7f"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_2/02_no_op.json",
+      "sha256": "bc37b1d41c6a85d21fdbc378618ca566dab6d3e2a2597f7f8bfa6d561a96be38"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_2/03_random.json",
+      "sha256": "1c55edf8bbdac721a7534eed5c29e2b5704035db02890ed8d2b4b9a8b3aee7c6"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_2/04_gradient.json",
+      "sha256": "9aa3ddab5d3be7e836f6f7610e95a85559f07b3cb38fa05b6ce1df0f5ab09f58"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_3/01_gradient.json",
+      "sha256": "6f636667928e4679cf437e2cb217e9e24089a20e70acaeb62b78ea5f2ead2c8f"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_3/02_random.json",
+      "sha256": "f5bf646ce2120be50a985b24b5fb5fdf1157fbb7e49a7f4f7470c7e839beddba"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_3/03_no_op.json",
+      "sha256": "88eacf02efd1624db7accb634095dcf20f48a2135e9eb757690663669b2f8100"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_3/04_spare.json",
+      "sha256": "63d6e6bc1d02973e8aa67d7d99a3dab3ef4c7fefa30d59bdd5f04d18c62ee1f7"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_4/01_random.json",
+      "sha256": "e4def6c7e3d1efe73b15b0cb8444bda75366fa82c357dad414d6297778e05fa6"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_4/02_gradient.json",
+      "sha256": "f57219a32cae2a171c481d065a2c2e556db57a5be3acadfe2862019b5acd1da2"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_4/03_spare.json",
+      "sha256": "70ed37c4b76b161d315554c099f7d5367f8693039f188dd4a259c747f757b57b"
+    },
+    {
+      "path": "configs/v0_5/bonsai_confirmation/block_4/04_no_op.json",
+      "sha256": "209fec09fc36c3c7a0b7049ec247013295e0b0a4748b2e49da4f90ead25dcd93"
+    }
+  ]
+}

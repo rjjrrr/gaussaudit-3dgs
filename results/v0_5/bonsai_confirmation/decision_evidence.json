@@ -1,0 +1,1033 @@
+{
+  "schema_version": "gaussaudit.v0_5_bonsai_confirmation.v1",
+  "scene": "bonsai",
+  "runtime_blocks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "outer_seeds": [
+    3407,
+    6000,
+    9001
+  ],
+  "heldout_view_count": 37,
+  "heldout_views": [
+    "DSCF5565.JPG",
+    "DSCF5573.JPG",
+    "DSCF5581.JPG",
+    "DSCF5589.JPG",
+    "DSCF5597.JPG",
+    "DSCF5605.JPG",
+    "DSCF5613.JPG",
+    "DSCF5621.JPG",
+    "DSCF5629.JPG",
+    "DSCF5637.JPG",
+    "DSCF5645.JPG",
+    "DSCF5653.JPG",
+    "DSCF5661.JPG",
+    "DSCF5669.JPG",
+    "DSCF5677.JPG",
+    "DSCF5685.JPG",
+    "DSCF5693.JPG",
+    "DSCF5701.JPG",
+    "DSCF5709.JPG",
+    "DSCF5717.JPG",
+    "DSCF5725.JPG",
+    "DSCF5733.JPG",
+    "DSCF5741.JPG",
+    "DSCF5749.JPG",
+    "DSCF5757.JPG",
+    "DSCF5765.JPG",
+    "DSCF5773.JPG",
+    "DSCF5781.JPG",
+    "DSCF5789.JPG",
+    "DSCF5797.JPG",
+    "DSCF5805.JPG",
+    "DSCF5813.JPG",
+    "DSCF5821.JPG",
+    "DSCF5829.JPG",
+    "DSCF5837.JPG",
+    "DSCF5845.JPG",
+    "DSCF5853.JPG"
+  ],
+  "replay_steps": 3000,
+  "threshold_rule": "max same-seed no-op drift across runtime blocks",
+  "max_no_op_drift_db": 0.019227672267604135,
+  "no_op_drifts_db": [
+    0.0007892814842449525,
+    0.0029860316096126382,
+    0.000228108586490805,
+    0.006930686332083269,
+    0.0007266998291015625,
+    0.01899956368111333,
+    0.006379514127164754,
+    0.0031362482019368088,
+    0.01670935347273428,
+    0.0077199678163282215,
+    0.0022593317805110757,
+    0.019227672267604135,
+    0.007168795611409706,
+    0.0001502165923241705,
+    0.016937462059225084,
+    0.0005511722049185153,
+    0.0024095483728352463,
+    0.002290210208379051
+  ],
+  "actions": [
+    {
+      "action": "spare",
+      "runtime_block_count": 4,
+      "seed_count_per_block": 3,
+      "effect_count": 12,
+      "threshold_db": 0.019227672267604135,
+      "mean_psnr_effect_db": 0.04737312299711179,
+      "worst_psnr_effect_db": 0.03779715460699862,
+      "mean_ssim_effect": 0.0007800253124924198,
+      "mean_lpips_effect": -0.0009397115088529395,
+      "gaussian_increment": [
+        2048
+      ],
+      "mean_training_time_delta_s": 0.529286133333331,
+      "median_training_time_delta_s": 0.5053932000000074,
+      "mean_peak_memory_delta_mb": 178.79134114583334,
+      "decision": "accept",
+      "block_summaries": [
+        {
+          "runtime_block": 1,
+          "mean_psnr_effect_db": 0.045797279289176394,
+          "worst_psnr_effect_db": 0.03779715460699862,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 2,
+          "mean_psnr_effect_db": 0.04781080366254997,
+          "worst_psnr_effect_db": 0.04215652878220055,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 3,
+          "mean_psnr_effect_db": 0.04550512846525715,
+          "worst_psnr_effect_db": 0.04083442687988281,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 4,
+          "mean_psnr_effect_db": 0.050379280571463646,
+          "worst_psnr_effect_db": 0.04205708890347637,
+          "all_seed_effects_above_threshold": true
+        }
+      ],
+      "leave_one_runtime_out": [
+        {
+          "held_out_runtime_block": 1,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.04083442687988281,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 2,
+          "threshold_db": 0.01899956368111333,
+          "worst_effect_db": 0.03779715460699862,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 3,
+          "threshold_db": 0.016937462059225084,
+          "worst_effect_db": 0.03779715460699862,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 4,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.03779715460699862,
+          "decision": "accept"
+        }
+      ],
+      "decision_stable_under_leave_one_out": true,
+      "effects": [
+        {
+          "psnr": 0.05217933654785156,
+          "ssim": 0.0006838392566990148,
+          "l1": -0.00013650002310404766,
+          "lpips": -0.0008915801708762605,
+          "seconds": 3.5466789000000034,
+          "peak_memory_mb": 178.5439453125,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.03779715460699862,
+          "ssim": 0.0007412804139627083,
+          "l1": -9.570761608916623e-05,
+          "lpips": -0.001082668030584183,
+          "seconds": 0.5693210999999962,
+          "peak_memory_mb": 178.74462890625,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.047415346712678996,
+          "ssim": 0.0009020357518582101,
+          "l1": -9.89468063454374e-05,
+          "lpips": -0.0008682163583265678,
+          "seconds": 0.011768299999971532,
+          "peak_memory_mb": 178.8720703125,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.05345318768475593,
+          "ssim": 0.000692014758651327,
+          "l1": -0.0001410586709106286,
+          "lpips": -0.0009035661413862861,
+          "seconds": -1.003087199999996,
+          "peak_memory_mb": 178.6142578125,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.04215652878220055,
+          "ssim": 0.0007307271699646956,
+          "l1": -9.43706899478626e-05,
+          "lpips": -0.000977610212725577,
+          "seconds": -1.2558277000000118,
+          "peak_memory_mb": 178.18505859375,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.04782269452069343,
+          "ssim": 0.000930723306294956,
+          "l1": -0.00010177820316843028,
+          "lpips": -0.000840719084481939,
+          "seconds": -0.470680399999992,
+          "peak_memory_mb": 178.8720703125,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.04192847174567049,
+          "ssim": 0.0007531691241908778,
+          "l1": -9.639724787022588e-05,
+          "lpips": -0.0011233401459616599,
+          "seconds": 2.5025182999999984,
+          "peak_memory_mb": 178.55322265625,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.04083442687988281,
+          "ssim": 0.000770179001060689,
+          "l1": -0.00010797932643342653,
+          "lpips": -0.0009701697004807774,
+          "seconds": -1.0574019000000021,
+          "peak_memory_mb": 178.94921875,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.053752486770218155,
+          "ssim": 0.0008716341611501033,
+          "l1": -0.00014884488002674112,
+          "lpips": -0.0008715864371608983,
+          "seconds": 0.4414653000000186,
+          "peak_memory_mb": 179.583984375,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.04555454769650069,
+          "ssim": 0.0006729090535962934,
+          "l1": -0.00011617921896883016,
+          "lpips": -0.0011436550601108542,
+          "seconds": 1.1028084999999876,
+          "peak_memory_mb": 178.333984375,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.04205708890347637,
+          "ssim": 0.000785437790123189,
+          "l1": -0.00010932156363048853,
+          "lpips": -0.0009265207761042782,
+          "seconds": 1.168371999999998,
+          "peak_memory_mb": 179.1298828125,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.06352620511441387,
+          "ssim": 0.0008263539623569738,
+          "l1": -0.0001814830796541371,
+          "lpips": -0.0006769059880359918,
+          "seconds": 0.7954983999999996,
+          "peak_memory_mb": 179.11376953125,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 9001
+        }
+      ]
+    },
+    {
+      "action": "gradient",
+      "runtime_block_count": 4,
+      "seed_count_per_block": 3,
+      "effect_count": 12,
+      "threshold_db": 0.019227672267604135,
+      "mean_psnr_effect_db": 0.06145981625393748,
+      "worst_psnr_effect_db": 0.05025373922812193,
+      "mean_ssim_effect": 0.001176605621973655,
+      "mean_lpips_effect": -0.0014283391772895264,
+      "gaussian_increment": [
+        2048
+      ],
+      "mean_training_time_delta_s": 20.236596275000004,
+      "median_training_time_delta_s": 3.8572263000000078,
+      "mean_peak_memory_delta_mb": 177.320556640625,
+      "decision": "accept",
+      "block_summaries": [
+        {
+          "runtime_block": 1,
+          "mean_psnr_effect_db": 0.059335519601633045,
+          "worst_psnr_effect_db": 0.053163734642232896,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 2,
+          "mean_psnr_effect_db": 0.05989844519812948,
+          "worst_psnr_effect_db": 0.05025373922812193,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 3,
+          "mean_psnr_effect_db": 0.06315131659980366,
+          "worst_psnr_effect_db": 0.056189201973580793,
+          "all_seed_effects_above_threshold": true
+        },
+        {
+          "runtime_block": 4,
+          "mean_psnr_effect_db": 0.06345398361618375,
+          "worst_psnr_effect_db": 0.057834779894029964,
+          "all_seed_effects_above_threshold": true
+        }
+      ],
+      "leave_one_runtime_out": [
+        {
+          "held_out_runtime_block": 1,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.05025373922812193,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 2,
+          "threshold_db": 0.01899956368111333,
+          "worst_effect_db": 0.053163734642232896,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 3,
+          "threshold_db": 0.016937462059225084,
+          "worst_effect_db": 0.05025373922812193,
+          "decision": "accept"
+        },
+        {
+          "held_out_runtime_block": 4,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.05025373922812193,
+          "decision": "accept"
+        }
+      ],
+      "decision_stable_under_leave_one_out": true,
+      "effects": [
+        {
+          "psnr": 0.06823792328705736,
+          "ssim": 0.0012198976568273956,
+          "l1": -0.00016376675685515069,
+          "lpips": -0.0016878345930898542,
+          "seconds": 3.4757107000000076,
+          "peak_memory_mb": 176.318359375,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.053163734642232896,
+          "ssim": 0.0010888882585473603,
+          "l1": -0.0001137378952793186,
+          "lpips": -0.0014679880963789638,
+          "seconds": 17.02850029999999,
+          "peak_memory_mb": 177.54541015625,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.05660490087560888,
+          "ssim": 0.0011868219117859846,
+          "l1": -0.00012763607240206393,
+          "lpips": -0.0011961665507909391,
+          "seconds": 196.1827191,
+          "peak_memory_mb": 177.3720703125,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.07067793768805686,
+          "ssim": 0.0012595927393114215,
+          "l1": -0.00016520021332276646,
+          "lpips": -0.001810992287622909,
+          "seconds": 1.4300544999999971,
+          "peak_memory_mb": 176.26171875,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.05876365867820965,
+          "ssim": 0.001031787008852536,
+          "l1": -0.00013145804405212402,
+          "lpips": -0.001246532072892076,
+          "seconds": 6.719728799999999,
+          "peak_memory_mb": 177.0224609375,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.05025373922812193,
+          "ssim": 0.0011352751706097397,
+          "l1": -8.847619834783868e-05,
+          "lpips": -0.0012035355777353651,
+          "seconds": 4.238741900000008,
+          "peak_memory_mb": 177.3798828125,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.06150008536673823,
+          "ssim": 0.0013033119407859228,
+          "l1": -0.00013616049309839867,
+          "lpips": -0.0018106910425263467,
+          "seconds": 7.139906399999987,
+          "peak_memory_mb": 176.58154296875,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.056189201973580793,
+          "ssim": 0.0011104570852743523,
+          "l1": -0.000131119092976726,
+          "lpips": -0.0013330045181351724,
+          "seconds": 4.555608400000011,
+          "peak_memory_mb": 177.66796875,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.07176466245909197,
+          "ssim": 0.0012382381671184328,
+          "l1": -0.0002035896822407436,
+          "lpips": -0.001351187559398448,
+          "seconds": -0.5905530999999797,
+          "peak_memory_mb": 178.1044921875,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.06295683577253897,
+          "ssim": 0.0012436380257477841,
+          "l1": -0.0001457221806049347,
+          "lpips": -0.0016774511015092974,
+          "seconds": 0.969422299999998,
+          "peak_memory_mb": 177.60205078125,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.057834779894029964,
+          "ssim": 0.001137118081788735,
+          "l1": -0.00013532700973587983,
+          "lpips": -0.0011967307812458805,
+          "seconds": 1.0926779000000053,
+          "peak_memory_mb": 178.38916015625,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.0695703351819823,
+          "ssim": 0.0011642414170341953,
+          "l1": -0.00018411212776963531,
+          "lpips": -0.001157955946149064,
+          "seconds": 0.5966380999999998,
+          "peak_memory_mb": 177.6015625,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 9001
+        }
+      ]
+    },
+    {
+      "action": "random",
+      "runtime_block_count": 4,
+      "seed_count_per_block": 3,
+      "effect_count": 12,
+      "threshold_db": 0.019227672267604135,
+      "mean_psnr_effect_db": 0.012516580186448559,
+      "worst_psnr_effect_db": 0.0020689577669692483,
+      "mean_ssim_effect": 0.00020091396731296748,
+      "mean_lpips_effect": -0.00035305022522135604,
+      "gaussian_increment": [
+        2048
+      ],
+      "mean_training_time_delta_s": 9.21137925,
+      "median_training_time_delta_s": 0.439181700000006,
+      "mean_peak_memory_delta_mb": 175.46638997395834,
+      "decision": "abstain",
+      "block_summaries": [
+        {
+          "runtime_block": 1,
+          "mean_psnr_effect_db": 0.013118778263126055,
+          "worst_psnr_effect_db": 0.00734251898688143,
+          "all_seed_effects_above_threshold": false
+        },
+        {
+          "runtime_block": 2,
+          "mean_psnr_effect_db": 0.011188008763769611,
+          "worst_psnr_effect_db": 0.006264093759899225,
+          "all_seed_effects_above_threshold": false
+        },
+        {
+          "runtime_block": 3,
+          "mean_psnr_effect_db": 0.014169589893237836,
+          "worst_psnr_effect_db": 0.0065813322324999035,
+          "all_seed_effects_above_threshold": false
+        },
+        {
+          "runtime_block": 4,
+          "mean_psnr_effect_db": 0.011589943825660734,
+          "worst_psnr_effect_db": 0.0020689577669692483,
+          "all_seed_effects_above_threshold": false
+        }
+      ],
+      "leave_one_runtime_out": [
+        {
+          "held_out_runtime_block": 1,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.0020689577669692483,
+          "decision": "abstain"
+        },
+        {
+          "held_out_runtime_block": 2,
+          "threshold_db": 0.01899956368111333,
+          "worst_effect_db": 0.0020689577669692483,
+          "decision": "abstain"
+        },
+        {
+          "held_out_runtime_block": 3,
+          "threshold_db": 0.016937462059225084,
+          "worst_effect_db": 0.0020689577669692483,
+          "decision": "abstain"
+        },
+        {
+          "held_out_runtime_block": 4,
+          "threshold_db": 0.019227672267604135,
+          "worst_effect_db": 0.006264093759899225,
+          "decision": "abstain"
+        }
+      ],
+      "decision_stable_under_leave_one_out": true,
+      "effects": [
+        {
+          "psnr": 0.01864371428618483,
+          "ssim": 0.00018243693016672946,
+          "l1": -6.720260087702407e-05,
+          "lpips": -0.00038083743404696,
+          "seconds": 107.81325510000002,
+          "peak_memory_mb": 175.3583984375,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.00734251898688143,
+          "ssim": 0.00017050472465718336,
+          "l1": -1.6603341980562375e-05,
+          "lpips": -0.00020570167013117535,
+          "seconds": 1.162169299999988,
+          "peak_memory_mb": 175.43701171875,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.013370101516311905,
+          "ssim": 0.00028176243240762844,
+          "l1": -4.353540370593059e-05,
+          "lpips": -0.0004890196629472598,
+          "seconds": 0.9764581000000021,
+          "peak_memory_mb": 175.44287109375,
+          "gaussian_increment": 2048,
+          "runtime_block": 1,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.016174677255992975,
+          "ssim": 0.00013978577948903226,
+          "l1": -6.340569942384078e-05,
+          "lpips": -0.00045000177782933415,
+          "seconds": -1.3709922999999975,
+          "peak_memory_mb": 175.322265625,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.011125255275416635,
+          "ssim": 0.0001783580393404094,
+          "l1": -1.4580584861138834e-05,
+          "lpips": -0.000174826464137523,
+          "seconds": -2.1834140000000133,
+          "peak_memory_mb": 175.04931640625,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.006264093759899225,
+          "ssim": 0.0002591448861198886,
+          "l1": 3.926254607534291e-06,
+          "lpips": -0.0004110434973562116,
+          "seconds": -0.36514789999998243,
+          "peak_memory_mb": 175.4443359375,
+          "gaussian_increment": 2048,
+          "runtime_block": 2,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.008357898609059333,
+          "ssim": 0.00017687597790272402,
+          "l1": -2.7680719220959243e-05,
+          "lpips": -0.0005660387309821824,
+          "seconds": 2.062368500000005,
+          "peak_memory_mb": 175.26318359375,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.0065813322324999035,
+          "ssim": 0.00018422668044637547,
+          "l1": -2.0973887797950258e-05,
+          "lpips": -0.00010415065932917189,
+          "seconds": 0.19606450000001985,
+          "peak_memory_mb": 174.87841796875,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.027569538838154273,
+          "ssim": 0.0003086038537927216,
+          "l1": -0.00010938255267368621,
+          "lpips": -0.0005102671078733578,
+          "seconds": 0.10194219999999632,
+          "peak_memory_mb": 176.17333984375,
+          "gaussian_increment": 2048,
+          "runtime_block": 3,
+          "seed": 9001
+        },
+        {
+          "psnr": 0.0020689577669692483,
+          "ssim": 0.00012270663235636192,
+          "l1": -1.5364330563996664e-05,
+          "lpips": -0.00030236650963086364,
+          "seconds": 1.774449099999984,
+          "peak_memory_mb": 175.20654296875,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 3407
+        },
+        {
+          "psnr": 0.010630220980257121,
+          "ssim": 0.00025844573974609375,
+          "l1": -2.5038078830048188e-05,
+          "lpips": -0.00042074878473538635,
+          "seconds": 0.6822988999999922,
+          "peak_memory_mb": 176.3525390625,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 6000
+        },
+        {
+          "psnr": 0.022070652729755835,
+          "ssim": 0.00014811593133046141,
+          "l1": -8.359251896271694e-05,
+          "lpips": -0.0002216004036568464,
+          "seconds": -0.3129005000000049,
+          "peak_memory_mb": 175.66845703125,
+          "gaussian_increment": 2048,
+          "runtime_block": 4,
+          "seed": 9001
+        }
+      ]
+    }
+  ],
+  "raw_results": [
+    {
+      "runtime_block": 1,
+      "action": "no_op",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/no_op/seed_3407.json",
+      "sha256": "eb770ef8fe55d96a92bc7ba0d267ca56a3c9886c92396a73532eb7e0b4e46087"
+    },
+    {
+      "runtime_block": 1,
+      "action": "no_op",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/no_op/seed_6000.json",
+      "sha256": "9bbd80678f48c2f230b2736071c22429d868899ff8dc82cb1f3a25797df7566f"
+    },
+    {
+      "runtime_block": 1,
+      "action": "no_op",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/no_op/seed_9001.json",
+      "sha256": "e97017937b2b39784534812d8a6d5ee7ed84b97f6e603d218570e978e235ecc2"
+    },
+    {
+      "runtime_block": 1,
+      "action": "spare",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/spare/seed_3407.json",
+      "sha256": "04e07a0d784877609c9bebad5331aa8cb699c21b82a8c93ca8b4c7286008b356"
+    },
+    {
+      "runtime_block": 1,
+      "action": "spare",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/spare/seed_6000.json",
+      "sha256": "b55dc769fcd4ae190622ab6038bf9dc0ae3a39c5c67727f06baf19bb297f8407"
+    },
+    {
+      "runtime_block": 1,
+      "action": "spare",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/spare/seed_9001.json",
+      "sha256": "c2b2c5cf5885ab27bbb5df6c57d85bfb2f03a127efc839cfc57d34528160dd01"
+    },
+    {
+      "runtime_block": 1,
+      "action": "gradient",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/gradient/seed_3407.json",
+      "sha256": "fb1e218ed75bfa3546fa291cb9244df84ed3d58d9d88bafb77b37d1f498cba02"
+    },
+    {
+      "runtime_block": 1,
+      "action": "gradient",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/gradient/seed_6000.json",
+      "sha256": "971a27ae06cb2e2cc70e0b18b712705562961544e14888b604ec558ebb403d65"
+    },
+    {
+      "runtime_block": 1,
+      "action": "gradient",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/gradient/seed_9001.json",
+      "sha256": "1c8f24af217ad3da0557ad74002bb8dbc1bf30cd0aca2cf74675c355d5c40c32"
+    },
+    {
+      "runtime_block": 1,
+      "action": "random",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/random/seed_3407.json",
+      "sha256": "f8792b411d869d7bf244ac2d4bb17210b19d38204ab6ddf5578c54b18be8b1bc"
+    },
+    {
+      "runtime_block": 1,
+      "action": "random",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/random/seed_6000.json",
+      "sha256": "b42f45c56ab8a3569a37c65e02d5719e9ab15e2769bc8687751a9cbe5f094ced"
+    },
+    {
+      "runtime_block": 1,
+      "action": "random",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_1/random/seed_9001.json",
+      "sha256": "827396f2fc5209002e5e27a5401036346062eceea48b3a9444c7036d84b6f2ed"
+    },
+    {
+      "runtime_block": 2,
+      "action": "no_op",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/no_op/seed_3407.json",
+      "sha256": "dc9f1739965953d5caf48254a88aafda8405de81a6ec14ae07f82ea61a043109"
+    },
+    {
+      "runtime_block": 2,
+      "action": "no_op",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/no_op/seed_6000.json",
+      "sha256": "3a636c218eb2880c2583ce210f17f1f13c49b9f9d8845aa33c3d8e0cff727c78"
+    },
+    {
+      "runtime_block": 2,
+      "action": "no_op",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/no_op/seed_9001.json",
+      "sha256": "e26438f75658c83e8004edb1908593f7a46fa4b19cc71e921a99d859fa65fba0"
+    },
+    {
+      "runtime_block": 2,
+      "action": "spare",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/spare/seed_3407.json",
+      "sha256": "cd443bd2d2f931597b7405a65eb6aaafc6be8409cbdec4f52de56f59bf2cd200"
+    },
+    {
+      "runtime_block": 2,
+      "action": "spare",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/spare/seed_6000.json",
+      "sha256": "662163992b4712cac4b39397bbfeb7550873673d88e9eaefff5a023951c894c1"
+    },
+    {
+      "runtime_block": 2,
+      "action": "spare",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/spare/seed_9001.json",
+      "sha256": "f879a5342b84a4841fc1b0c0b9ebc87ff1cde3ab9b902c7bc9954658e3071075"
+    },
+    {
+      "runtime_block": 2,
+      "action": "gradient",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/gradient/seed_3407.json",
+      "sha256": "f4cc059eb72015049d420c35a4c45b35bdf161df989b0dd0b157a6b3ce4f8664"
+    },
+    {
+      "runtime_block": 2,
+      "action": "gradient",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/gradient/seed_6000.json",
+      "sha256": "a4153f2278985e62ac70fd29a816c0bb45f6e62979d73fd1d1afb1aa40bc9ce9"
+    },
+    {
+      "runtime_block": 2,
+      "action": "gradient",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/gradient/seed_9001.json",
+      "sha256": "7a0e9c8400fee8d2057ed382e86ec7ff616c8e3eb7f4f60956254d7a8aed5627"
+    },
+    {
+      "runtime_block": 2,
+      "action": "random",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/random/seed_3407.json",
+      "sha256": "7771f5249282362ad8b2259f0546cad85bb85dfc7f9a2c306cb79327b28923f5"
+    },
+    {
+      "runtime_block": 2,
+      "action": "random",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/random/seed_6000.json",
+      "sha256": "9a030feb52e4111d2e7a26d11e9a0635867322ad9f62a897b0e9e4e52cf8278e"
+    },
+    {
+      "runtime_block": 2,
+      "action": "random",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_2/random/seed_9001.json",
+      "sha256": "62a80afd7311dffc533fd65c3e09b48542a1e750202eba1b0bc336baa8ade1d0"
+    },
+    {
+      "runtime_block": 3,
+      "action": "no_op",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/no_op/seed_3407.json",
+      "sha256": "c5bee62b8dd2079b4861e446692ae0b54154f067f152d1645a990f037d720e1d"
+    },
+    {
+      "runtime_block": 3,
+      "action": "no_op",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/no_op/seed_6000.json",
+      "sha256": "98acbf016716bf046d8c317d74cc08c6647a1579dbb61b9731c62afe7bd7256b"
+    },
+    {
+      "runtime_block": 3,
+      "action": "no_op",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/no_op/seed_9001.json",
+      "sha256": "9f6f6a34380ddc4ec90875647299ccd7ebb12fc57b6ef642d727dbdf1d95c293"
+    },
+    {
+      "runtime_block": 3,
+      "action": "spare",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/spare/seed_3407.json",
+      "sha256": "53cc9e0115f3615030050dfb6dcb0c0b45bd7e67a67ed2e717c7ede0324148cd"
+    },
+    {
+      "runtime_block": 3,
+      "action": "spare",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/spare/seed_6000.json",
+      "sha256": "807dc9780af9898ec9eab18128b197df4a9258a9175bd9535ef989a4eb4e45fa"
+    },
+    {
+      "runtime_block": 3,
+      "action": "spare",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/spare/seed_9001.json",
+      "sha256": "37fdd4873ed4671b7558da42472d8f01468a140a058fc9134ae722115e479ae6"
+    },
+    {
+      "runtime_block": 3,
+      "action": "gradient",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/gradient/seed_3407.json",
+      "sha256": "a0bbdaddbc2fad0ad06397f79e2c6b64bcd0eb50e0d3eb69b3814e2b9033936d"
+    },
+    {
+      "runtime_block": 3,
+      "action": "gradient",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/gradient/seed_6000.json",
+      "sha256": "10eb3447daed43d00d944d006745ceb671eb41747b5616b81b2f3ab88606309a"
+    },
+    {
+      "runtime_block": 3,
+      "action": "gradient",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/gradient/seed_9001.json",
+      "sha256": "e65b057bd50cb3c5e49546c0a84b216adbc81d365d9e484d6933f6bff437bb53"
+    },
+    {
+      "runtime_block": 3,
+      "action": "random",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/random/seed_3407.json",
+      "sha256": "10275986460411a5cd43974ecff5e2f4c8c7d3661f31f385c1cd71fe20d71ecc"
+    },
+    {
+      "runtime_block": 3,
+      "action": "random",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/random/seed_6000.json",
+      "sha256": "03db0f698d45a9e5404aea25386ba455cb4d49badb2d4d908ccff6a0edaf236d"
+    },
+    {
+      "runtime_block": 3,
+      "action": "random",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_3/random/seed_9001.json",
+      "sha256": "4caf75971b9caee4e01362a37e46244f0f23110234f39cec415184b65bc7ea57"
+    },
+    {
+      "runtime_block": 4,
+      "action": "no_op",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/no_op/seed_3407.json",
+      "sha256": "a9ef9dc51c57014dd487b593afa66ebec912fa653cb296350abef6a3c85f0f3a"
+    },
+    {
+      "runtime_block": 4,
+      "action": "no_op",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/no_op/seed_6000.json",
+      "sha256": "b9f7a85bddd77a7ff25569846827f4bc63a0d41b0cfa2feb08a2222967f5dae7"
+    },
+    {
+      "runtime_block": 4,
+      "action": "no_op",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/no_op/seed_9001.json",
+      "sha256": "d7f270762417ff2771a1e68c4e101962b44ade22a20f9b02ba2e3aa5d7cadf96"
+    },
+    {
+      "runtime_block": 4,
+      "action": "spare",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/spare/seed_3407.json",
+      "sha256": "4a3fcb2140218b1a05ac4eb75e5c722a46c55375178fccd71c8847e296b5dd84"
+    },
+    {
+      "runtime_block": 4,
+      "action": "spare",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/spare/seed_6000.json",
+      "sha256": "df5c4165906436491304117bb8ce3ded54901d231878569cdb7152a2b9035e4a"
+    },
+    {
+      "runtime_block": 4,
+      "action": "spare",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/spare/seed_9001.json",
+      "sha256": "41e84ac73369af4b1cc5908383448c9ac9bb5f7c15f444c1b8e94196190dac5b"
+    },
+    {
+      "runtime_block": 4,
+      "action": "gradient",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/gradient/seed_3407.json",
+      "sha256": "522a56dee6ce6c3ef0409513dc163db5ccecd7744cedab39e10794f37ca3c3d6"
+    },
+    {
+      "runtime_block": 4,
+      "action": "gradient",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/gradient/seed_6000.json",
+      "sha256": "fed59e5878fcc641bc981763c6db350ae065dc416d465c6de63d37ed38e7eaf6"
+    },
+    {
+      "runtime_block": 4,
+      "action": "gradient",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/gradient/seed_9001.json",
+      "sha256": "7aa603e9ab674deb7b7c75dd955362a6251f251c53f0e08f3931be136124cbe3"
+    },
+    {
+      "runtime_block": 4,
+      "action": "random",
+      "seed": 3407,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/random/seed_3407.json",
+      "sha256": "7c93dc27fce65baa64aee15396f5765490f0186d9e67a743aea136d5111e7252"
+    },
+    {
+      "runtime_block": 4,
+      "action": "random",
+      "seed": 6000,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/random/seed_6000.json",
+      "sha256": "70c0028da29090576deb12377536bc045a7af8b9a318a4b424d5989f57aa9cba"
+    },
+    {
+      "runtime_block": 4,
+      "action": "random",
+      "seed": 9001,
+      "path": "results/v0_5/bonsai_confirmation/raw/block_4/random/seed_9001.json",
+      "sha256": "829cfecf1f8ae3d13fc926aa5fc37934698dff45b4b734e33d62baebf53a2e2f"
+    }
+  ]
+}

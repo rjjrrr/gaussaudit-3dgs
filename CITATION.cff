@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use GaussAudit, cite this software and the upstream 3DGS/provider papers."
+title: "GaussAudit: Multi-Horizon Counterfactual Densification Auditing for 3DGS"
+version: 0.3.0
+date-released: 2026-08-02
+type: software
+license: MIT
+authors:
+  - name: "GaussAudit contributors"
+keywords:
+  - 3D Gaussian Splatting
+  - densification
+  - counterfactual evaluation
+  - resource-bounded computer vision
+references:
+  - type: article
+    title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+    authors:
+      - family-names: Kerbl
+        given-names: Bernhard
+    year: 2023
+  - type: article
+    title: "SPARE-GS: Structural Parsimony and Resource Efficiency for 3D Gaussian Splatting"
+    authors:
+      - family-names: Chen
+        given-names: Zhang
+    year: 2026

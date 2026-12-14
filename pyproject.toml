@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaussaudit-3dgs"
+version = "0.4.0"
+description = "Proposal-preserving counterfactual densification auditing for 3D Gaussian Splatting"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "GaussAudit contributors"}]
+keywords = ["3dgs", "gaussian-splatting", "densification", "computer-vision"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+graphdeco = ["torch>=2.0"]
+analysis = ["matplotlib>=3.7", "numpy>=1.24"]
+
+[project.scripts]
+gaussaudit = "gaussaudit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gaussaudit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

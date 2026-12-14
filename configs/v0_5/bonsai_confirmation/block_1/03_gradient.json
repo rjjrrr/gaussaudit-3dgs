@@ -1,0 +1,30 @@
+{
+  "schema_version": "gaussaudit.replay_manifest.v1",
+  "protocol_id": "gaussaudit.v0_5.bonsai_confirmation.block_1.gradient.v1",
+  "frozen_at": "2026-08-04T00:00:00+08:00",
+  "research_question": "Does the previously observed Bonsai Top-2048 decision remain stable under four fresh runtime blocks and all standard test cameras?",
+  "runtime_block": 1,
+  "sequence_index": 3,
+  "action_name": "gradient",
+  "replay_steps": 3000,
+  "heldout_views": 0,
+  "outer_seeds": [
+    3407,
+    6000,
+    9001
+  ],
+  "branches": [
+    "direct"
+  ],
+  "decision_rule": "Keep max same-seed no-op drift. Treat runtime block as the independent unit. Do not change thresholds after results are observed.",
+  "scenes": [
+    {
+      "name": "bonsai",
+      "source": "${GAUSSAUDIT_DATA_ROOT}/bonsai",
+      "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_native_250k_i3099/chkpnt3099.pth",
+      "audit_summary": "${GAUSSAUDIT_REPO_ROOT}/configs/v0_5/controls/bonsai_gradient_2048/audit_summary.json",
+      "resolution": 4,
+      "white_background": false
+    }
+  ]
+}

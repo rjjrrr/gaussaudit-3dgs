@@ -1,0 +1,14 @@
+{
+  "schema_version": "gaussaudit.spare_export.v1",
+  "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_ship_native_120k_stable/chkpnt3000.pth",
+  "checkpoint_sha256": "5c5840a417d7bb9597eeac5f1268e41f5bd59685fdeaa4a0c49a20bd9d05878f",
+  "checkpoint_iteration": 3000,
+  "gaussian_count": 91853,
+  "spare_commit": "d3dc2524f6c8c8708f95fa41ce2d484dc15d6f14",
+  "grid_size": 32,
+  "nonzero_gradient_count": 76865,
+  "weight_min": 0.450684517621994,
+  "weight_max": 1.498294472694397,
+  "runtime_csv": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_v0_5_ship_spare_export/spare_runtime_i3000.csv",
+  "parent_proposal_id": "1c6fa185e091fbd7622cefd226fb374ee93d8a6c0232c4ea34ec8f66fb815cc1"
+}

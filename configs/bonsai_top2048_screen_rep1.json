@@ -1,0 +1,30 @@
+{
+  "schema_version": "gaussaudit.replay_manifest.v1",
+  "protocol_id": "gaussaudit.bonsai_spare_top2048.milestone_eval.screen_rep1.v1",
+  "research_question": "Can a 16x larger proposal-preserving SPARE-GS action produce a signal that clears the scene-calibrated Bonsai runtime floor?",
+  "frozen_at": "2026-08-02T00:00:00+08:00",
+  "runtime_replicate": 1,
+  "replay_steps": 3000,
+  "evaluation_milestones": [100, 250, 500, 1000, 2000, 3000],
+  "heldout_views": 3,
+  "outer_seeds": [3407, 6000, 9001],
+  "branches": ["direct"],
+  "action": {
+    "provider": "SPARE-GS.online_budget_manager",
+    "operation": "clone",
+    "budget": 2048,
+    "proposal_id": "186e39a9038bddcc874d85dd3311d1b586e8a07b87a9b02caa7c5f52e3edf89d"
+  },
+  "decision_rule": "Run replicate 2 only if the paired Top-2048 minus reused no-op effect is same-sign across all three seeds and its worst-case absolute effect exceeds the preregistered Bonsai no-op drift floor of 0.008922 dB.",
+  "control_reuse": "Pair with the already frozen Bonsai milestone-evaluation no-op results from runtime replicate 1; no-op is action-independent and uses the identical checkpoint, seeds, camera schedule, milestones and process isolation.",
+  "scenes": [
+    {
+      "name": "bonsai",
+      "source": "${GAUSSAUDIT_DATA_ROOT}/bonsai",
+      "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_native_250k_i3099/chkpnt3099.pth",
+      "audit_summary": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_top2048_control_v1/audit_summary.json",
+      "resolution": 4,
+      "white_background": false
+    }
+  ]
+}

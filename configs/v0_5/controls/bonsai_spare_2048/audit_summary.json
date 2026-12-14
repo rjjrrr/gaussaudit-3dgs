@@ -1,0 +1,15 @@
+{
+  "accepted_packet_count": 0,
+  "configuration": {
+    "budget": 2048,
+    "checkpoint": "E:\\gaussian-splatting_1\\output\\gaussaudit_bonsai_native_250k_i3099\\chkpnt3099.pth",
+    "control": "proposal-preserving direct action",
+    "operation": "clone",
+    "proposal": "configs/v0_5/controls/bonsai_spare_2048/proposal.json",
+    "proposal_id": "186e39a9038bddcc874d85dd3311d1b586e8a07b87a9b02caa7c5f52e3edf89d",
+    "provider": "SPARE-GS.online_budget_manager"
+  },
+  "decisions": [],
+  "schema_version": "gaussaudit.direct_control.v1",
+  "status": "frozen_direct_control"
+}

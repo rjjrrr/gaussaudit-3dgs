@@ -1,0 +1,23 @@
+{
+  "schema_version": "gaussaudit.v0_5_split_validation.v1",
+  "protocol_id": "gaussaudit.v0_5.bonsai_spare_top2048_split.v1",
+  "frozen_at": "2026-08-05T00:00:00+08:00",
+  "research_question": "Does the existing audit and certificate logic produce a reproducible decision for one matched-budget split action?",
+  "scene": "bonsai",
+  "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_native_250k_i3099/chkpnt3099.pth",
+  "source": "${GAUSSAUDIT_DATA_ROOT}/bonsai",
+  "audit_summary": "${GAUSSAUDIT_REPO_ROOT}/configs/v0_5/controls/bonsai_spare_2048/audit_summary.json",
+  "proposal_id": "186e39a9038bddcc874d85dd3311d1b586e8a07b87a9b02caa7c5f52e3edf89d",
+  "operation": "split",
+  "parent_budget": 2048,
+  "expected_gaussian_increment": 2048,
+  "runtime_blocks": [1, 2, 3, 4],
+  "outer_seeds": [3407, 6000, 9001],
+  "replay_steps": 3000,
+  "heldout_views": 0,
+  "resolution": 4,
+  "white_background": false,
+  "extended_metrics": true,
+  "no_op_source": "E:/gaussian-splatting_1/output/gaussaudit_v0_5_bonsai_confirmation",
+  "decision_rule": "Reuse matching v0.5 Bonsai no-op blocks and keep max same-seed no-op drift. Do not change budget or threshold after observing results."
+}

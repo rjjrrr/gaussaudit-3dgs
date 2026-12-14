@@ -1,0 +1,25 @@
+{
+  "schema_version": "gaussaudit.runtime_replicate_manifest.v1",
+  "minimum_runtime_replicates": 2,
+  "minimum_gain_db": 0.0,
+  "proposal_id": "186e39a9038bddcc874d85dd3311d1b586e8a07b87a9b02caa7c5f52e3edf89d",
+  "conditions": [
+    {
+      "name": "bonsai_spare_top2048_milestone_evaluation",
+      "replicates": [
+        {
+          "replicate_id": "r1",
+          "direct_control": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_top2048_control_v1/audit_summary.json",
+          "no_op_root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_horizon_curve_v1/bonsai",
+          "direct_root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_top2048_screen_rep1_v1/bonsai"
+        },
+        {
+          "replicate_id": "r2",
+          "direct_control": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_top2048_control_v1/audit_summary.json",
+          "no_op_root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_milestone_eval_rep2_v1/bonsai",
+          "direct_root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_top2048_confirm_rep2_v1/bonsai"
+        }
+      ]
+    }
+  ]
+}

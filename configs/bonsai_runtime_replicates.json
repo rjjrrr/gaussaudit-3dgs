@@ -1,0 +1,14 @@
+{
+  "schema_version": "gaussaudit.runtime_replicate_manifest.v1",
+  "minimum_runtime_replicates": 2,
+  "minimum_gain_db": 0.0,
+  "conditions": [
+    {
+      "name": "segmented_with_milestone_evaluation",
+      "replicates": [
+        {"replicate_id": "r1", "root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_horizon_curve_v1/bonsai"},
+        {"replicate_id": "r2", "root": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_bonsai_milestone_eval_rep2_v1/bonsai"}
+      ]
+    }
+  ]
+}

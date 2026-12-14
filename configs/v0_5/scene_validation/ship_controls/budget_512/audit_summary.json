@@ -1,0 +1,15 @@
+{
+  "accepted_packet_count": 0,
+  "configuration": {
+    "budget": 512,
+    "checkpoint": "E:\\gaussian-splatting_1\\output\\gaussaudit_ship_native_120k_stable\\chkpnt3000.pth",
+    "control": "proposal-preserving direct action",
+    "operation": "clone",
+    "proposal": "E:\\gaussian-splatting_1\\gaussaudit-3dgs\\configs\\v0_5\\scene_validation\\ship_controls\\budget_512\\proposal.json",
+    "proposal_id": "dd2f99ee90850c972111c2577124205cbe424ca7f2e35bedd4d46463c9e4cdba",
+    "provider": "SPARE-GS.online_budget_manager"
+  },
+  "decisions": [],
+  "schema_version": "gaussaudit.direct_control.v1",
+  "status": "frozen_direct_control"
+}

@@ -1,0 +1,15 @@
+{
+  "accepted_packet_count": 0,
+  "configuration": {
+    "budget": 2048,
+    "checkpoint": "E:\\gaussian-splatting_1\\output\\gaussaudit_bonsai_native_250k_i3099\\chkpnt3099.pth",
+    "control": "proposal-preserving direct action",
+    "operation": "clone",
+    "proposal": "configs/v0_5/controls/bonsai_gradient_2048/proposal.json",
+    "proposal_id": "0f6f7882a6a46dad1da2442f696c99a2b8fd5c296cd2a4bb097175be3ff1ad4a",
+    "provider": "gradient"
+  },
+  "decisions": [],
+  "schema_version": "gaussaudit.direct_control.v1",
+  "status": "frozen_direct_control"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "gaussaudit.replay_manifest.v1",
+  "protocol_id": "gaussaudit.v0_5.ship.block_2.spare_1024.v1",
+  "frozen_at": "2026-08-05T00:00:00+08:00",
+  "research_question": "Does proposal-preserving SPARE budget auditing produce a reproducible risk decision on a second frozen scene?",
+  "runtime_block": 2,
+  "sequence_index": 4,
+  "action_name": "spare_1024",
+  "budget": 1024,
+  "replay_steps": 3000,
+  "heldout_views": 0,
+  "outer_seeds": [
+    3407,
+    6000,
+    9001
+  ],
+  "branches": [
+    "direct"
+  ],
+  "decision_rule": "Keep max same-seed no-op drift; runtime block is the statistical unit; do not tune after observation.",
+  "scenes": [
+    {
+      "name": "ship",
+      "source": "${GAUSSAUDIT_DATA_ROOT}/ship_public_subset",
+      "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_ship_native_120k_stable/chkpnt3000.pth",
+      "audit_summary": "${GAUSSAUDIT_REPO_ROOT}/configs/v0_5/scene_validation/ship_controls/budget_1024/audit_summary.json",
+      "resolution": -1,
+      "white_background": true
+    }
+  ]
+}

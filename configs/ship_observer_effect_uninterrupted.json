@@ -1,0 +1,21 @@
+{
+  "schema_version": "gaussaudit.replay_manifest.v1",
+  "protocol_id": "gaussaudit.ship.observer_effect.uninterrupted.v1",
+  "research_question": "Does intermediate evaluation, rather than the action alone, change the long-run counterfactual estimate?",
+  "frozen_at": "2026-08-02T00:00:00+08:00",
+  "replay_steps": 3000,
+  "heldout_views": 3,
+  "outer_seeds": [3407, 6000, 9001],
+  "branches": ["no_op", "direct"],
+  "condition": "single uninterrupted optimization segment with terminal evaluation only",
+  "scenes": [
+    {
+      "name": "ship",
+      "source": "${GAUSSAUDIT_DATA_ROOT}/ship_public_subset",
+      "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_ship_native_120k_stable/chkpnt3000.pth",
+      "audit_summary": "${GAUSSAUDIT_ARTIFACT_ROOT}/outer_direct_budgeted_ship_p1_h500_r3/outer_00/audit_summary.json",
+      "resolution": 4,
+      "white_background": true
+    }
+  ]
+}

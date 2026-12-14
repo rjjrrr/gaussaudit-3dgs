@@ -1,0 +1,4 @@
+This tiny text artifact exists only for the dependency-free CLI demonstration.
+Real experiments must pass a Graphdeco .pth checkpoint; its iteration, Gaussian
+count and SHA256 are then inspected from the checkpoint itself.
+

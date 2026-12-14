@@ -1,0 +1,12 @@
+{
+  "schema_version": "gaussaudit.observations.v1",
+  "observations": [
+    {"operation": "clone", "outer_run": 0, "psnr_gain_db": 0.11},
+    {"operation": "clone", "outer_run": 1, "psnr_gain_db": 0.08},
+    {"operation": "clone", "outer_run": 2, "psnr_gain_db": 0.13},
+    {"operation": "split", "outer_run": 0, "psnr_gain_db": -0.06},
+    {"operation": "split", "outer_run": 1, "psnr_gain_db": -0.03},
+    {"operation": "split", "outer_run": 2, "psnr_gain_db": -0.09}
+  ]
+}
+

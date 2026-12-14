@@ -1,0 +1,23 @@
+{
+  "schema_version": "gaussaudit.replay_manifest.v1",
+  "protocol_id": "gaussaudit.chair.milestone_eval.rep2.v1",
+  "research_question": "Does the Chair budgeted Top-128 horizon curve reproduce in a fresh CUDA runtime replicate?",
+  "frozen_at": "2026-08-02T00:00:00+08:00",
+  "runtime_replicate": 2,
+  "replay_steps": 3000,
+  "evaluation_milestones": [100, 250, 500, 1000, 2000, 3000],
+  "heldout_views": 3,
+  "outer_seeds": [3407, 6000, 9001],
+  "branches": ["no_op", "direct"],
+  "decision_rule": "Do not inspect partial results; compare signs and no-op drift with runtime replicate 1.",
+  "scenes": [
+    {
+      "name": "chair",
+      "source": "${GAUSSAUDIT_DATA_ROOT}/chair_public_subset",
+      "checkpoint": "${GAUSSAUDIT_ARTIFACT_ROOT}/gaussaudit_chair_native_120k/chkpnt3000.pth",
+      "audit_summary": "${GAUSSAUDIT_ARTIFACT_ROOT}/outer_direct_budgeted_chair_p1_h500_r3/outer_00/audit_summary.json",
+      "resolution": 4,
+      "white_background": true
+    }
+  ]
+}
