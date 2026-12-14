@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+dist/
+build/
+.venv/
+uv.lock
+.idea/
+.vscode/
+.torch_cache/
+
+# Public repository policy: never commit datasets, checkpoints or raw models.
+data/
+datasets/
+output/
+outputs/
+demo/
+checkpoints/
+models/
+*.pth
+*.pt
+*.ckpt
+*.ply
+*.npz
+
